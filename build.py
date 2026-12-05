@@ -254,7 +254,7 @@ def write(path, content):
         f.write(content)
 
 def main():
-    with open("data.csv", mode="r", encoding="utf-8") as f:
+    with open("data.csv", mode="r", encoding="utf-8-sig") as f:
         rows = [r for r in csv.DictReader(f) if r.get("slug")]
     if os.path.isdir("dist"):
         shutil.rmtree("dist")
